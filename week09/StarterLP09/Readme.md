@@ -231,7 +231,7 @@ Suggested order of work
 Start with ideas 1–4 (pure functions, fast, and they deliver the branch coverage). Add 5–7 for the date and error rules, then 8, 9 and 10 for UI, invariants and E2E.
 
 I can turn ideas 1–4 into a runnable Jest file with validateReservation and calculatePrice stubs, or draft the React Testing Library tests for idea 8. Which would help your team more?
-<details>
+</details>
 
 
 ## Step 4: Evaluate the Contextual Response
