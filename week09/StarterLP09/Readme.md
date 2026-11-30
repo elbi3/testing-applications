@@ -233,6 +233,7 @@ Start with ideas 1–4 (pure functions, fast, and they deliver the branch covera
 I can turn ideas 1–4 into a runnable Jest file with validateReservation and calculatePrice stubs, or draft the React Testing Library tests for idea 8. Which would help your team more?
 <details>
 
+
 ## Step 4: Evaluate the Contextual Response
 
 Review the response generated from your contextual prompt.
@@ -273,6 +274,7 @@ Check whether:
 
 </details>
 
+
 ## Step 5: Compare the Prompts
 
 Compare the results of the general prompt and your contextual prompt.
@@ -287,6 +289,7 @@ Include:
 - One test idea you created that the LLM missed
 
 It goes without saying that a prompt with all the details is better. I am struggling to see how this is not just common sense. My first output from Claude was in Python, because Claude chose to guess I wanted tests in Python. That guess was probably "correct" with little/no information, since Python is likely the most prompted language. Adding requirements felt like the real assignment, I would have done it at the beginning. I think the ideas Claude gave were fine, however I would say a "weakness" is its desire to over-compensate. It usually tries to go large-scope as a default. Please see my note for #7:  `| 7. Error type and precedence tests | Accept | I feel called out ("Assert on the error code, not just that something threw.") | None |`. Claude called all the ideas I created.
+
 
 ## Step 6: Create the Final Test Cases
 
@@ -321,6 +324,8 @@ For the source, use one of the following:
 | TC-05 | All requested nights must be available. Unavailable dates produce an unavailable error. | An existing confirmed booking covers only the night of Jul 12 (Jul 12 to Jul 13). All other dates are open. | Submit a booking for 2 guests, Jul 10 to Jul 15 (5 nights, so the blocked night is in the middle). | UNAVAILABLE error (distinct from the INVALID error). No booking is created, and Jul 10, 11, 13 and 14 stay available. | AI-generated and verified |
 
 </details>
+
+
 ## Step 7: Reflect on Human and AI Responsibilities
 
 Answer the following questions:
